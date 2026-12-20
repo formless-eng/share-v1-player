@@ -6,6 +6,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ReactNode } from 'react';
 import { base } from 'viem/chains';
 
+import { DelegationRevoker } from '@/app/components/DelegationRevoker';
 import { Player } from '@/app/components/Player';
 import { AssetContextProvider } from '@/app/contexts/AssetContext';
 import { PlayerContextProvider } from '@/app/contexts/PlayerContext';
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             }}
           >
             <SmartWalletsProvider>
+              <DelegationRevoker />
               <PlayerContextProvider>
                 <AssetContextProvider>
                   <Player />
